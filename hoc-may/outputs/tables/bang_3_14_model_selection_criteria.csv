@@ -1,0 +1,10 @@
+Tiêu chí,Kết quả hoặc nhận xét
+Thuật toán được lựa chọn,Random Forest Regressor
+Kịch bản sử dụng,"Kịch bản 1 (Có G1, G2)"
+Cấu hình siêu tham số,"n_estimators=200, max_depth=10, min_samples_leaf=2"
+MAE trên tập kiểm tra,1.19
+RMSE trên tập kiểm tra,2.00
+R² trên tập kiểm tra,0.80
+Độ ổn định qua 5 fold,Độ lệch chuẩn MAE = 0.18 (rất ổn định)
+Thời gian huấn luyện,0.292 giây
+Lý do lựa chọn,"Mô hình đạt MAE thấp nhất, R² cao nhất (~0.89), kiểm soát quá khớp tốt và dự đoán ổn định"

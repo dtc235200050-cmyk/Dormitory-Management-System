@@ -1,0 +1,6 @@
+Mô hình,MAE (TB ± ĐLC),RMSE (TB ± ĐLC),R² (TB ± ĐLC),MSE (TB ± ĐLC),Thời gian (s)
+DummyRegressor,3.40 ± 0.63,4.56 ± 0.63,-0.04 ± 0.05,21.23 ± 5.84,0.0097
+Linear Regression,3.52 ± 0.38,4.61 ± 0.33,-0.09 ± 0.22,21.33 ± 2.93,0.0118
+Decision Tree Regressor,4.10 ± 0.38,5.53 ± 0.54,-0.57 ± 0.33,30.88 ± 6.19,0.0114
+Random Forest Regressor,2.95 ± 0.30,3.96 ± 0.31,0.20 ± 0.14,15.79 ± 2.40,0.1491
+Gradient Boosting Regressor,3.17 ± 0.26,4.04 ± 0.21,0.16 ± 0.17,16.38 ± 1.71,0.0667

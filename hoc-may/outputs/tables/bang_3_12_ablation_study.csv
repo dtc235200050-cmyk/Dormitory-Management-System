@@ -1,0 +1,6 @@
+Cấu hình,MAE (CV),RMSE (CV),Thay đổi MAE
+Mô hình ban đầu (RF default),0.953,1.569,–
++ Đặc trưng (ΔG),0.929,1.523,-0.025
++ Điều chỉnh cấu hình,0.938,1.558,+0.010
++ Tối ưu siêu tham số,0.929,1.523,-0.009
+Mô hình sau cải tiến (Tối ưu),0.929,1.523,-0.024

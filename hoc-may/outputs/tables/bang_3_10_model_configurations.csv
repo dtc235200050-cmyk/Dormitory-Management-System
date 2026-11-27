@@ -1,0 +1,4 @@
+Thuật toán,Cấu hình thử nghiệm,MAE trung bình,Nhận xét
+Decision Tree,"Điều chỉnh max_depth=5, min_samples_leaf=4",0.98,Giảm overfitting so với cấu hình mặc định
+Random Forest,"Điều chỉnh n_estimators=200, max_depth=10, min_samples_leaf=2",0.94,Giảm overfitting so với cấu hình mặc định
+Gradient Boosting,"Điều chỉnh learning_rate=0.05, n_estimators=200, max_depth=3",1.03,Giảm overfitting so với cấu hình mặc định

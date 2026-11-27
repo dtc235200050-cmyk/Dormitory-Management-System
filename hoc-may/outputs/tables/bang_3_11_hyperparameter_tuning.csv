@@ -1,0 +1,9 @@
+Thuật toán,Siêu tham số,Không gian tìm kiếm,Giá trị tối ưu
+Decision Tree,max_depth,"{3, 5, 10, 15, None}",5
+Decision Tree,min_samples_leaf,"{1, 2, 4, 8}",4
+Random Forest,n_estimators,"{100, 200, 300}",100
+Random Forest,max_depth,"{5, 10, 20, None}",20
+Random Forest,min_samples_leaf,"{1, 2, 4}",1
+Gradient Boosting,n_estimators,"{100, 200, 300}",100
+Gradient Boosting,learning_rate,"{0.01, 0.05, 0.1}",0.05
+Gradient Boosting,max_depth,"{2, 3, 4}",4

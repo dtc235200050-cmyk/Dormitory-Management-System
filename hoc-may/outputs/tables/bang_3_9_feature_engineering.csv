@@ -1,0 +1,3 @@
+Cấu hình,MAE kiểm định chéo,RMSE kiểm định chéo,Nhận xét
+Đặc trưng ban đầu,0.95,1.57,Mốc so sánh ban đầu
+Bổ sung ΔG (G2 - G1),0.93,1.52,"Giảm sai số, tăng độ hội tụ"

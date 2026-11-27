@@ -1,0 +1,10 @@
+{
+  "total_records": 395,
+  "total_features": 33,
+  "missing_values": 0,
+  "missing_percentage": 0.0,
+  "duplicated_records": 0,
+  "anomalies": "Không phát hiện giá trị ngoài miền hợp lệ",
+  "categorical_count": 17,
+  "numerical_count": 16
+}
